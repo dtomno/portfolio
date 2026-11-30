@@ -130,11 +130,11 @@ export const PROJECTS: Project[] = [
       "A full-featured digital platform for Kenyan savings groups (chamas). Replaces WhatsApp threads and Excel sheets with transparent, auditable tools for contributions, loans, fines, merry-go-round, investments, dividends, meetings, a welfare fund, documents, bank/mobile-money statement reconciliation, and an AI-powered Chama Advisor.",
     tags: ['Next.js', 'TypeScript', 'React Native', 'Docker'],
     images: [kikobas1, kikobas2, kikobas3, kikobas4, kikobas5, kikobas6, kikobas7, kikobas8],
-    status: 'In Testing',      
+    // status: '',      
     links: [
       // { label: 'GitHub', href: 'https://github.com/dtomno/kikobas' },
-      { label: 'Live Web demo', href: 'https://staging.kikobas.com' },
-      { label: 'Live Mobile demo', href: 'https://play.google.com/apps/internaltest/4701665182068619191' }
+      { label: 'Live Web App', href: 'https://kikobas.com' },
+      // { label: 'Live Mobile demo', href: 'https://play.google.com/apps/internaltest/4701665182068619191' }
     ],
   },  
   {
